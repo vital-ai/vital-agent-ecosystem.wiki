@@ -1,1 +1,1 @@
-Welcome to the vital-agent-ecosystem wiki!
+# Vital Agent Ecosystem Documentation
