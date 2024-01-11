@@ -1,3 +1,0 @@
-# Vital Agent Ecosystem Documentation
-
-
